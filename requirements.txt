@@ -1,0 +1,6 @@
+pyrogram==2.0.106
+cryptg==0.4
+python-dotenv
+tgcalls
+tgcalls-audio
+tgcalls-ffmpeg
