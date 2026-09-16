@@ -1,0 +1,12 @@
+{
+  "name": "ronak-vc-glitch-bot",
+  "description": "VC Glitch Bot — Team Ronak Bots",
+  "keywords": ["telegram", "vc", "glitch", "pyrogram"],
+  "formation": { "worker": { "quantity": 1 } },
+  "env": {
+    "BOT_TOKEN": { "required": true },
+    "API_ID": { "required": true },
+    "API_HASH": { "required": true },
+    "OWNER_ID": { "required": true }
+  }
+}
